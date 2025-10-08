@@ -1,0 +1,58 @@
+* {
+  margin: 0%;
+}
+body {
+  justify-content: space-between;
+  background-color: rgb(248, 225, 244);
+}
+.heading {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+#nav1 {
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(255, 255, 255);
+    padding: 30px;
+    width: 800px;
+    margin: auto;
+    margin-top: 20px;
+}
+.home1 {
+}
+.top {
+  display: flex;
+  gap: 15px;
+  text-decoration: none;
+}
+button {
+  margin-top: 20px;
+  background-color: rgb(174, 109, 234);
+  border: 0px;
+  color: white;
+  border-radius: 5px;
+  padding: 10px;
+}
+.home2 {
+  margin-top: 30px;
+
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.home2 div {
+  background-color: rgb(236, 219, 253);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px 15px;
+}
+.imghome {
+  margin-left: 20px;
+}
